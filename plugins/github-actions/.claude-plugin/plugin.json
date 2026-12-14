@@ -1,0 +1,7 @@
+{
+  "name": "github-actions",
+  "description": "GitHub Actions 워크플로의 action 버전 피닝, 권한 최소화, 명령어 인젝션 방지 규칙",
+  "author": {
+    "name": "novdov"
+  }
+}

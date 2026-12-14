@@ -14,6 +14,11 @@
       "name": "spec-workflow",
       "source": "./plugins/spec-workflow",
       "description": "스펙 작성, 스펙 리뷰, 작업 시작, 스펙 대비 구현 검증, 테스트 리뷰"
+    },
+    {
+      "name": "github-actions",
+      "source": "./plugins/github-actions",
+      "description": "GitHub Actions 워크플로의 action 버전 피닝, 권한 최소화, 명령어 인젝션 방지 규칙"
     }
   ]
 }
