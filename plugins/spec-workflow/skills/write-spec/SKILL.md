@@ -1,10 +1,10 @@
 ---
 name: write-spec
 description: >
-  대화 맥락에서 새 스펙 문서를 작성하거나 기존 스펙 문서를 인터뷰로 보강하고 review-spec 지적을 반영
+  대화 맥락에서 새 스펙 문서를 작성하거나 기존 스펙 문서를 인터뷰로 보강하고 review-spec 지적을 반영. 확정한 스펙의 문체를 검토
   Use when the user asks to create, write, draft, or refine a spec.
 allowed-tools: AskUserQuestion, Bash, Read, Write, Edit, Glob, Grep, Skill
-argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path> --apply <finding-ids>"
+argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path> --apply <finding-ids> | <spec-file-path> --finalize"
 ---
 
 # 스펙 문서 작성
@@ -35,6 +35,7 @@ argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path
   - 기존 스펙 모드 (파일 경로 인자): 기존 스펙 문서를 읽고 인터뷰로 보강
   - 참조 스펙 기반 모드 (`--ref <path>` 인자): 참조 스펙을 읽고 그 안의 작업 단위에 해당하는 새 스펙을 작성
 - 반영 흐름 (`<spec-path> --apply <번호 목록>` 인자): review-spec이 호출하면 review-spec의 지적을 스펙에 반영. 작성 흐름의 단계를 다시 실행하지 않음
+- 확정 흐름 (`<spec-path> --finalize` 인자): 작성과 리뷰를 마친 스펙의 문체를 검토하고 수정. 반영 흐름이 재리뷰를 권장하지 않을 때, review-spec이 반영할 지적 없이 끝날 때 실행하며 사용자가 직접 실행할 수도 있음
 
 ## 작성 흐름
 
@@ -222,6 +223,7 @@ argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path
   - 미결로 남긴 항목이 있다면 그 목록
   - "미확인" 항목과 구현 단계에서 확인할 항목의 목록
   - 탐침 코드를 보존했으면 그 경로. 구현 단계에서 재사용하기 위함
+  - 다음 단계로 스펙 리뷰(`/spec-workflow:review-spec <스펙 경로>`)와 리뷰 없이 확정하는 방법(`/spec-workflow:write-spec <스펙 경로> --finalize`)
 - 수정 요청이 있으면 반영한 뒤 종료. 사용자가 제안에 답하지 않고 다음 작업을 지시하면 제안이 승인된 것으로 간주
   - 단 제안 중 정책, 범위, 상호작용 모델에 해당하는 항목은 암묵 승인 대상에서 제외하고 `AskUserQuestion`으로 확인
 
@@ -259,6 +261,16 @@ argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path
 - 반영 결과와 반영 중 새로 생긴 결정을 요약
 - 이 스킬 디렉토리의 상위 디렉토리에 있는 `review-spec/SKILL.md`의 "루프 제어"에 따라 재리뷰 권장 여부를 판정. 권장하면 반영으로 변경된 섹션을 함께 제시
 - 사용자 결정 필요 항목이 남았으면 그 목록
+- 재리뷰를 권장하지 않고 사용자 결정 필요 항목도 남지 않았으면 확정 흐름 실행
+
+## 확정 흐름
+
+리뷰 라운드마다 문체를 검토하면 이후 반영으로 바뀔 문장까지 검토하게 되므로 문체 검토는 스펙을 확정할 때 1회만 실행
+
+1. `<dir>/<스펙 파일명>.style`(`<dir>`은 반영 흐름 1단계와 같음)에 기록된 해시와 `git hash-object <스펙 경로>`의 결과를 비교. 같으면 "직전 문체 검토 이후 스펙 변경 없음"을 알리고 종료
+2. Skill 도구로 `korean-writing:review-korean-style <스펙 경로> --punctuation strict --style 구문체` 실행
+3. 보고된 위반을 수정. 수정안이 문장의 의미를 변경하면 수정안을 적용하지 않고 사용자에게 확인
+4. 수정을 마친 스펙의 `git hash-object` 결과를 `<dir>/<스펙 파일명>.style`에 기록(`<dir>`이 없으면 생성)하고 수정 내역을 요약하여 보고
 
 ## 규칙
 
