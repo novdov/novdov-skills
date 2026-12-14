@@ -1,8 +1,6 @@
 ---
 name: write-spec
-description: >
-  대화 맥락에서 새 스펙 문서를 작성하거나 기존 스펙 문서를 인터뷰로 보강하고 review-spec 지적을 반영. 확정한 스펙의 문체를 검토
-  Use when the user asks to create, write, draft, or refine a spec.
+description: 대화 맥락에서 새 스펙 문서를 작성하거나 기존 스펙을 인터뷰로 보강하고 스펙 리뷰 지적을 반영. 사용자가 스펙 작성, 초안, 보강을 요청할 때 사용
 allowed-tools: AskUserQuestion, Bash, Read, Write, Edit, Glob, Grep, Skill
 argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path> --apply <finding-ids> | <spec-file-path> --finalize"
 ---

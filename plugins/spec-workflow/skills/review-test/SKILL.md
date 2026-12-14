@@ -1,10 +1,6 @@
 ---
 name: review-test
-description: >
-  테스트 코드와 스펙 검증 계획의 정확성과 가치를 리뷰
-  잘못된 테스트를 식별하고 유지보수 부담만 주는 저가치 테스트에 대해 삭제/개선 방향을 제안
-  스펙 문서의 검증 섹션에서는 비용 대비 효용이 낮은 검증 항목을 사전에 식별
-  인자가 없으면 현재 브랜치의 base 대비 변경된 파일이 대상
+description: 테스트 코드와 스펙 완료 기준의 정확성과 가치를 리뷰하고 저가치 테스트의 삭제, 개선 방향을 제안. 사용자가 테스트 리뷰를 요청할 때 사용
 allowed-tools: Agent, AskUserQuestion, Read, Glob, Grep, Bash
 argument-hint: "[path-or-pattern...]"
 ---

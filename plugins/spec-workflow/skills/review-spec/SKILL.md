@@ -1,6 +1,6 @@
 ---
 name: review-spec
-description: 스펙 문서의 구현 가능성 및 완성도 리뷰
+description: 스펙 문서를 구현자가 결정을 추측하지 않고 구현할 수 있는지 코드베이스 일치, 완성도, 완료 기준 관점에서 리뷰. 사용자가 스펙 리뷰를 요청할 때 사용
 allowed-tools: Agent, AskUserQuestion, Read, Glob, Grep, Skill, Write, Bash(git:*), Bash(mkdir:*), Bash(cp:*), Bash(mv:*), Bash(ls:*)
 argument-hint: "<spec-file-path> [--diff]"
 ---

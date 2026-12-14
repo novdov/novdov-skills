@@ -1,8 +1,6 @@
 ---
 name: korean-writing
-description: >
-  한국어 글의 문체 규칙(종결 문체, 문장 부호, 어휘, 문장 구조, 문장 태도)
-  Use when writing or editing Korean text: documents, commit messages, PR titles and bodies, PR comments, and skill or instruction files.
+description: 한국어 글의 문체 규칙(종결 문체, 문장 부호, 어휘, 문장 구조, 문장 태도). 문서, 커밋 메시지, PR 제목과 본문, PR 코멘트, 스킬과 지침 파일 등 한국어 글을 작성하거나 수정할 때 사용
 user-invocable: false
 ---
 

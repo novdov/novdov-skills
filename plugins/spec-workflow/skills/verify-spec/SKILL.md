@@ -1,8 +1,6 @@
 ---
 name: verify-spec
-description: >
-  구현을 마친 브랜치의 변경을 스펙 문서와 대조하고 스펙의 완료 기준을 실행하여 검증
-  Use when implementation of a spec is finished and the user asks to verify it against the spec.
+description: 구현을 마친 브랜치의 변경을 스펙 문서와 대조하고 스펙의 완료 기준을 실행하여 검증. 스펙 구현을 마친 뒤 스펙 대비 검증을 요청할 때 사용
 allowed-tools: AskUserQuestion, Bash, Read, Edit, Glob, Grep, Skill
 argument-hint: "<spec-file-path>"
 ---

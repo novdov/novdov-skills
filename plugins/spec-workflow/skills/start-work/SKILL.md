@@ -1,6 +1,6 @@
 ---
 name: start-work
-description: 작업 브랜치 생성 및 작업 시작
+description: 작업 브랜치를 생성하고 작업 단위를 나누어 작업을 시작. 스펙 파일을 지정하면 스펙을 분할 기준으로 사용. 사용자가 새 작업 시작을 요청할 때 사용
 allowed-tools: Bash(git:*), EnterWorktree, Read
 argument-hint: "[spec-file] <prefix> <description>"
 ---
