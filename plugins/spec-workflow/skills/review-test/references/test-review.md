@@ -42,7 +42,7 @@
 
 테스트 컨벤션 스킬(`test-design-convention`, 프로젝트의 테스트 컨벤션 스킬)을 사용할 수 있으면 해당 SKILL.md를 읽음. 사용할 수 있는 스킬이 없으면 이 단계를 생략하고 판단 관점만으로 리뷰
 
-### 4. 테스트 검토 (서브 에이전트)
+### 4. 테스트 리뷰 (서브 에이전트)
 
 Agent 도구(subagent_type=general-purpose)로 실행
 

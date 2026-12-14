@@ -23,8 +23,8 @@ Claude Code에서 마켓플레이스를 추가한 뒤 필요한 플러그인 설
 
 - `korean-writing`: 한국어 글의 종결 문체, 문장 부호, 어휘, 문장 구조, 문장 태도 규칙 정의
   - 사용자가 직접 호출하지 않고 에이전트가 한국어 글을 작성하거나 수정할 때 참조
-- `review-korean-style`: 한국어 문서가 `korean-writing` 규칙을 따르는지 검토하고 위반 사항을 보고
-  - 파일을 수정하지 않고 검토 결과만 보고
+- `review-korean-style`: 한국어 문서가 `korean-writing` 규칙을 따르는지 리뷰하고 위반 사항을 보고
+  - 파일을 수정하지 않고 리뷰 결과만 보고
 
 ### spec-workflow
 
