@@ -1,0 +1,7 @@
+{
+  "name": "python-code-quality",
+  "description": "Python 문법, 타입 힌트, 호출과 비교 스타일, 예외 처리, import, 테스트 함수 구조 규칙",
+  "author": {
+    "name": "novdov"
+  }
+}
