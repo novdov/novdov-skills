@@ -1,6 +1,6 @@
 ---
 name: review-korean-style
-description: 한국어 문서가 korean-writing 문체 규칙을 따르는지 검토하고 위반 사항을 보고. 사용자가 문서의 문체, 어조, 문장 부호 검토를 요청하거나 문서를 작성하는 스킬이 작성을 마쳤을 때 사용
+description: 한국어 문서가 korean-writing 문체 규칙을 따르는지 검토하고 위반 사항을 보고. 사용자가 문서의 문체, 어조, 문장 부호 검토를 요청할 때 사용
 allowed-tools: Agent, Read
 argument-hint: "<file-path> [--punctuation strict|standard] [--style <역할별 종결 문체>]"
 ---
