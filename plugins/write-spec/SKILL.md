@@ -268,4 +268,4 @@ argument-hint: "[spec-file-path] | --ref <reference-spec-path> | <spec-file-path
 - 코드 위치는 파일 경로와 심볼(LSP나 grep으로 찾을 수 있는 클래스, 함수, 메서드, 상수 이름)로 지정하고 줄 번호로 지정하지 않음. 코드가 변경되면 줄 번호가 실제 코드 위치와 일치하지 않기 때문
   - 중첩된 심볼은 상위 심볼과 함께 명시 (예: `src/auth/service.py`의 `AuthService.refresh_token`)
   - 심볼로 지정할 수 없는 위치(모듈 최상위 문장, 설정 파일의 블록 등)는 grep으로 찾을 수 있는 고유 문자열이나 설정 키로 지정하고 `file:line`은 보조로만 병기
-- 한국어로 작성
+- 스펙 문서는 작성 전에 Skill 도구로 `korean-writing:korean-writing`을 불러와 그 규칙으로 작성. 종결 문체는 구문체, 문장 부호 정책은 `strict` 적용
