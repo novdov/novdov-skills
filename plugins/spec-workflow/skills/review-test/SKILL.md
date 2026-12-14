@@ -5,16 +5,17 @@ allowed-tools: Agent, AskUserQuestion, Read, Glob, Grep, Bash
 argument-hint: "[path-or-pattern...]"
 ---
 
-$ARGUMENTS가 없으면 현재 브랜치의 base 대비 diff를, 있으면 지정된 파일/디렉토리/패턴을 대상으로 리뷰
+# 테스트와 검증 계획 리뷰
 
-## 모드 감지
+$ARGUMENTS로 지정한 테스트 코드와 스펙 문서의 검증 계획을 리뷰
 
-대상 파일의 종류에 따라 리뷰 모드를 결정하고 해당 reference 파일을 Read로 읽어 흐름을 따름
+## 인자
 
-- **테스트 코드**: 테스트 파일 패턴(`*test*`, `*spec*` 등 코드 파일) → `references/test-review.md`
-- **스펙 문서**: 마크다운 문서 중 검증/테스트 관련 섹션이 포함된 파일 → `references/spec-review.md`
-
-두 종류가 섞여 있으면 각각의 흐름을 따름. 어느 쪽에도 해당하지 않으면 사용자에게 확인
+- `[path-or-pattern...]`: 리뷰 대상 파일, 디렉토리, 패턴. 없으면 현재 브랜치의 base 대비 diff가 대상
+- 대상 파일의 종류에 따라 리뷰 흐름을 결정하고 해당 reference 파일을 Read로 읽어 흐름을 따름
+  - 테스트 코드 리뷰 흐름: 테스트 파일 패턴(`*test*`, `*spec*` 등 코드 파일) → `references/test-review.md`
+  - 스펙 검증 계획 리뷰 흐름: 마크다운 문서 중 검증/테스트 관련 섹션이 포함된 파일 → `references/spec-review.md`
+- 두 종류가 섞여 있으면 각각의 흐름을 따름. 어느 쪽에도 해당하지 않으면 사용자에게 확인
 
 ## 판단 관점: 가치
 

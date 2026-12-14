@@ -5,17 +5,19 @@ allowed-tools: AskUserQuestion, Bash, Read, Edit, Glob, Grep, Skill
 argument-hint: "<spec-file-path>"
 ---
 
+# 스펙 기준 구현 검증
+
 $ARGUMENTS 스펙 문서를 기준으로 현재 브랜치의 구현을 검증
 
 ## 실행 단계
 
-### 1. 입력 확인
+### 1. 검증 대상 확보
 
 - 스펙 경로가 비어 있거나 파일이 존재하지 않으면 사용자에게 경로를 요청
 - 스펙 문서 전문을 읽음
 - `git merge-base HEAD main`으로 base 커밋을 확인(main이 없으면 master)하고 `git diff <base>..HEAD`로 브랜치의 변경을 확보
 
-### 2. 스펙 대조
+### 2. 스펙과 브랜치 변경 대조
 
 브랜치의 변경이 스펙의 결정, 계약, 변경 대상을 모두 반영했는지, 범위 밖 항목을 변경하지 않았는지 확인
 
@@ -35,7 +37,7 @@ $ARGUMENTS 스펙 문서를 기준으로 현재 브랜치의 구현을 검증
 
 브랜치에서 추가하거나 변경한 테스트 파일이 있으면 그 파일 경로만 인자로 지정하여 Skill 도구로 `spec-workflow:review-test` 실행. 인자 없이 실행하면 커밋된 스펙 문서까지 리뷰 대상이 됨
 
-### 5. 불일치 처리
+### 5. 스펙 불일치 처리
 
 2~4단계에서 발견한 스펙과의 불일치를 아래 기준으로 처리
 
