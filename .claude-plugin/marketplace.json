@@ -1,0 +1,14 @@
+{
+  "name": "novdov-skills",
+  "description": "에이전트 작업 흐름과 문서 작성용 Claude Code 플러그인",
+  "owner": {
+    "name": "novdov"
+  },
+  "plugins": [
+    {
+      "name": "korean-writing",
+      "source": "./plugins/korean-writing",
+      "description": "한국어 글의 문체 규칙과 문체 검토"
+    }
+  ]
+}
