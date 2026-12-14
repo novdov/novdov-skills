@@ -9,6 +9,11 @@
       "name": "korean-writing",
       "source": "./plugins/korean-writing",
       "description": "한국어 글의 문체 규칙과 문체 검토"
+    },
+    {
+      "name": "spec-workflow",
+      "source": "./plugins/spec-workflow",
+      "description": "스펙 문서 작성, 스펙 리뷰, 테스트 리뷰"
     }
   ]
 }

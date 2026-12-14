@@ -1,0 +1,6 @@
+{
+  "name": "spec-workflow",
+  "description": "스펙 문서 작성, 스펙 리뷰, 테스트 리뷰",
+  "author": { "name": "novdov" },
+  "dependencies": ["korean-writing"]
+}
