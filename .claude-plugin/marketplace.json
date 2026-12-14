@@ -19,6 +19,11 @@
       "name": "github-actions",
       "source": "./plugins/github-actions",
       "description": "GitHub Actions 워크플로의 action 버전 피닝, 권한 최소화, 명령어 인젝션 방지 규칙"
+    },
+    {
+      "name": "test-design",
+      "source": "./plugins/test-design",
+      "description": "테스트 범위, AAA 구조, assertion 경계, 테스트 더블 선택과 Fake 설계 규칙"
     }
   ]
 }

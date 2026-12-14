@@ -5,6 +5,7 @@
 - `korean-writing`: 에이전트가 작성하는 한국어 글(문서, 커밋 메시지, PR 등)에 일관된 문체 규칙 적용
 - `spec-workflow`: 스펙 작성부터 리뷰, 작업 시작, 구현 검증까지 스펙 기반 작업 흐름 제공
 - `github-actions`: GitHub Actions 워크플로에 action 버전 피닝과 보안 규칙 적용
+- `test-design`: 테스트 코드가 관찰 가능한 결과로 계약을 검증하도록 테스트 설계 규칙 적용
 
 ## 설치
 
@@ -15,6 +16,7 @@ Claude Code에서 마켓플레이스를 추가한 뒤 필요한 플러그인 설
 /plugin install korean-writing@novdov-skills
 /plugin install spec-workflow@novdov-skills
 /plugin install github-actions@novdov-skills
+/plugin install test-design@novdov-skills
 ```
 
 - `spec-workflow`만 설치해도 `korean-writing`까지 사용 가능
@@ -38,3 +40,7 @@ Claude Code에서 마켓플레이스를 추가한 뒤 필요한 플러그인 설
 ### github-actions
 
 - `github-actions`: 워크플로를 작성하거나 수정할 때 참조하는 action 버전 피닝, 권한 최소화, 명령어 인젝션 방지 규칙
+
+### test-design
+
+- `test-design-convention`: 테스트 코드를 작성하거나 수정할 때 참조하는 테스트 범위, assertion 경계, 테스트 더블 선택과 Fake 설계 규칙
