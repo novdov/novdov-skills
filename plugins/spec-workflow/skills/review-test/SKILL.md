@@ -1,6 +1,6 @@
 ---
 name: review-test
-description: 테스트 코드와 스펙 완료 기준의 정확성과 가치를 리뷰하고 저가치 테스트의 삭제, 개선 방향을 제안. 사용자가 테스트 리뷰를 요청할 때 사용
+description: 테스트 코드와 스펙 완료 기준의 정확성과 가치를 리뷰하고 저가치 테스트를 삭제하거나 개선하는 방향을 제안. 사용자가 테스트 리뷰를 요청할 때 사용
 allowed-tools: Agent, AskUserQuestion, Read, Glob, Grep, Bash
 argument-hint: "[path-or-pattern...]"
 ---
