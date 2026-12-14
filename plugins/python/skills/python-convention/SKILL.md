@@ -1,5 +1,5 @@
 ---
-name: python-code-quality
+name: python-convention
 description: >
   Mandatory Python coding standards. Must be consulted whenever writing, editing,
   refactoring, or reviewing Python code in any context: .py files, notebooks,
