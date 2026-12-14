@@ -1,14 +1,6 @@
 ---
 name: python-convention
-description: >
-  Mandatory Python coding standards. Must be consulted whenever writing, editing,
-  refactoring, or reviewing Python code in any context: .py files, notebooks,
-  test code, or Python snippets inside other tasks - even for small one-line
-  changes and even when Python is only a minor part of a larger task.
-  Key rules: X | Y union types (never Optional), kwargs-style calls, is not None,
-  walrus operator (:=), except as exc, early return, no assert in production (use cast for narrowing),
-  compare full objects in tests, module-level test functions only (no test classes),
-  lowercase class vars, meaningful loop vars.
+description: Python 코딩 규칙(최신 문법, 타입 힌트, 호출과 비교 스타일, 예외 처리, import, 테스트 함수 구조). .py 파일, 노트북, 테스트 코드, 다른 작업에 포함된 Python 코드를 작성, 수정, 리팩터링, 리뷰할 때 사용. 한 줄 수정이거나 작업의 일부만 Python이어도 사용
 user-invocable: false
 ---
 
