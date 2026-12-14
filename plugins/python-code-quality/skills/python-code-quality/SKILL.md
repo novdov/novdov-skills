@@ -55,7 +55,5 @@ user-invocable: false
 ## 테스트 작성
 
 - 테스트는 반드시 모듈 레벨 함수로 작성 (클래스 내부 테스트 메서드 금지)
-- 결과 검증 시 기대 객체를 생성하여 직접 비교 (필드별 개별 비교보다 객체 비교 선호)
-- 테스트 함수명: 현재형/능동태, 3인칭 단수 생략 (예: `test_create_user`, `test_raise_error_when_invalid`)
-  - 실패 테스트: `test_cannot_xxx` (예: `test_cannot_create_skip_with_negative`)
+- 실패 테스트 함수명: `test_cannot_xxx` (예: `test_cannot_create_skip_with_negative`)
 - 상세 설계 규칙(테스트 단위, mock/fake 전략, 구조 등)은 test-design-convention 스킬 참조

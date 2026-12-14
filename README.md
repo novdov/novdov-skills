@@ -23,6 +23,8 @@ Claude Code에서 마켓플레이스를 추가한 뒤 필요한 플러그인 설
 
 - `spec-workflow`만 설치해도 `korean-writing`까지 사용 가능
   - Claude Code가 `spec-workflow`를 설치할 때 의존 플러그인인 `korean-writing`을 함께 설치
+- `python-code-quality`만 설치해도 `test-design`까지 사용 가능
+  - Claude Code가 `python-code-quality`를 설치할 때 의존 플러그인인 `test-design`을 함께 설치
 
 ## 스킬 구성
 
