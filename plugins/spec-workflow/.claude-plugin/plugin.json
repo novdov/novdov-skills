@@ -1,6 +1,6 @@
 {
   "name": "spec-workflow",
-  "description": "스펙 작성, 스펙 리뷰, 작업 시작, 스펙 대비 구현 검증, 테스트 리뷰",
+  "description": "스펙 작성, 스펙 리뷰, 작업 시작, 스펙 대비 구현 검증, 테스트 리뷰, PR 생성",
   "author": {
     "name": "novdov"
   },
