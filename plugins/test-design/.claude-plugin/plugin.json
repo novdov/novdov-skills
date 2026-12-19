@@ -1,6 +1,6 @@
 {
   "name": "test-design",
-  "description": "테스트 범위, AAA 구조, assertion 경계, 테스트 더블 선택과 Fake 설계 규칙",
+  "description": "테스트 범위, AAA 구조, assertion 대상, 테스트 더블 선택과 Fake 설계 규칙",
   "author": {
     "name": "novdov"
   }

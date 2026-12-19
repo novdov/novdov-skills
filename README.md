@@ -68,7 +68,7 @@ Claude Code에서 마켓플레이스를 추가한 뒤 필요한 플러그인 설
 
 ### test-design
 
-- `test-design-convention`: 테스트 코드를 작성하거나 수정할 때 참조하는 테스트 범위, assertion 경계, 테스트 더블 선택과 Fake 설계 규칙
+- `test-design-convention`: 테스트 코드를 작성하거나 수정할 때 참조하는 테스트 범위, assertion 대상, 테스트 더블 선택과 Fake 설계 규칙
 
 ### python
 

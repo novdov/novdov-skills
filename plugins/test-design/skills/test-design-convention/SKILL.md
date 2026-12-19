@@ -1,6 +1,6 @@
 ---
 name: test-design-convention
-description: 테스트 설계 규칙(AAA 구조, 단일 동작 검증, assertion 경계, setup 추출, 파라미터화, 소유하지 않은 코드, Fake을 우선하는 테스트 더블 전략, 테스트 이름). 테스트 코드를 작성, 수정, 리뷰할 때, 실패하는 테스트를 수정하거나 테스트 케이스를 추가할 때, fixture/fake/helper를 작성할 때, mock과 fake 중 무엇을 사용할지 결정할 때, 중복 테스트를 삭제할 때 사용
+description: 테스트 설계 규칙(AAA 구조, 단일 동작 검증, assertion 대상, setup 추출, 파라미터화, 소유하지 않은 코드, Fake을 우선하는 테스트 더블 전략, 테스트 이름). 테스트 코드를 작성, 수정, 리뷰할 때, 실패하는 테스트를 수정하거나 테스트 케이스를 추가할 때, fixture/fake/helper를 작성할 때, mock과 fake 중 무엇을 사용할지 결정할 때, 중복 테스트를 삭제할 때 사용
 user-invocable: false
 ---
 
@@ -31,7 +31,7 @@ user-invocable: false
   - 각 단계의 경계가 시각적으로 드러나야 독자가 테스트 의도를 빠르게 파악 가능
 - Arrange가 비어 있으면(fixture로 충분한 경우) 공백 줄 없이 Act부터 시작
 
-## Assertion 경계
+## Assertion 대상
 
 - assertion의 검증 대상을 테스트가 호출하는 API에서 관찰 가능한 결과로 한정
   - public API를 통해 테스트하면서 internal 변환의 중간 결과를 기대하면 기대값이 public API로 관찰되는 결과와 불일치
