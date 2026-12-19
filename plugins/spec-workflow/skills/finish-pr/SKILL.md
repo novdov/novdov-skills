@@ -2,7 +2,7 @@
 name: finish-pr
 description: 현재 브랜치의 PR을 Squash Merge하고 정리
 allowed-tools: Bash(bash:*)
-argument-hint: "[--update] [--deploy]"
+argument-hint: "[--update] [--deploy] [--admin]"
 ---
 
 # PR Merge 워크플로우
@@ -13,6 +13,7 @@ argument-hint: "[--update] [--deploy]"
 
 - `--update`: base 브랜치 변경 사항을 현재 브랜치에 반영 후 머지
 - `--deploy`: 머지 후 base 브랜치를 release에 푸시
+- `--admin`: 저장소 관리자 권한으로 브랜치 보호 규칙(필수 리뷰 등)을 우회하여 머지
 
 ## 출력
 

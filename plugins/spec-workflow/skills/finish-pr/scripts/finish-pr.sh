@@ -3,11 +3,13 @@ set -eu
 
 UPDATE=false
 DEPLOY=false
+ADMIN=false
 
 for arg in "$@"; do
   case "$arg" in
     --update) UPDATE=true ;;
     --deploy) DEPLOY=true ;;
+    --admin) ADMIN=true ;;
     *) echo "Unknown flag: $arg" >&2; exit 1 ;;
   esac
 done
@@ -33,8 +35,13 @@ else
   gh pr checks "$PR_NUMBER" --repo "$REPO" --watch
 fi
 
-echo "Merging PR with --admin"
-gh pr merge "$PR_NUMBER" --repo "$REPO" --squash --delete-branch --admin
+MERGE_ARGS=(--squash --delete-branch)
+if [[ "$ADMIN" == true ]]; then
+  MERGE_ARGS+=(--admin)
+fi
+
+echo "Merging PR"
+gh pr merge "$PR_NUMBER" --repo "$REPO" "${MERGE_ARGS[@]}"
 
 git switch "$BASE_BRANCH"
 git pull origin "$BASE_BRANCH"
