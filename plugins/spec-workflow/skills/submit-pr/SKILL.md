@@ -2,7 +2,7 @@
 name: submit-pr
 description: 현재 브랜치의 변경 사항으로 PR 생성
 argument-hint: "[PR에 반영할 요청 사항]"
-allowed-tools: Bash(git:*), Bash(gh:*), Bash(sed:*), Bash(xargs:*), Read(~/.claude/CLAUDE.md), Write, Skill
+allowed-tools: Bash(git:*), Bash(gh:*), Bash(sed:*), Bash(xargs:*), Write, Skill
 ---
 
 # PR 생성 워크플로우
@@ -22,7 +22,7 @@ allowed-tools: Bash(git:*), Bash(gh:*), Bash(sed:*), Bash(xargs:*), Read(~/.clau
 
 2. **미커밋 변경 사항 커밋** (미커밋 변경 사항이 있는 경우)
    - 변경 사항을 논리적 단위로 분리하여 각각 커밋
-   - 글로벌 커밋 규칙을 따라 커밋(~/.claude/CLAUDE.md)
+   - 사용자 지침과 프로젝트 지침(CLAUDE.md 등)의 커밋 규칙을 따라 커밋
 
 3. **변경 사항 분석**
    - `git fetch origin {base}`로 원격 base 브랜치 갱신
