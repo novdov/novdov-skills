@@ -1,6 +1,6 @@
 ---
 name: finish-pr
-description: 현재 브랜치의 PR을 Squash Merge하고 정리
+description: CI 통과를 기다린 뒤 현재 브랜치의 PR을 Squash Merge하고 로컬 브랜치를 정리. 사용자가 PR 머지를 요청할 때 사용
 allowed-tools: Bash(bash:*)
 argument-hint: "[--update] [--deploy] [--admin]"
 ---
