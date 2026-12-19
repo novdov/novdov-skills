@@ -12,7 +12,7 @@ argument-hint: "[--update] [--deploy] [--admin]"
 ## 인자
 
 - `--update`: base 브랜치 변경 사항을 현재 브랜치에 반영 후 머지
-- `--deploy`: 머지 후 base 브랜치를 release에 푸시
+- `--deploy`: 머지 후 base 브랜치를 `release` 브랜치에 push. `release` 브랜치로 배포하는 저장소에서 사용
 - `--admin`: 저장소 관리자 권한으로 브랜치 보호 규칙(필수 리뷰 등)을 우회하여 머지
 
 ## 출력
