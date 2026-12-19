@@ -1,6 +1,6 @@
 ---
 name: submit-pr
-description: 현재 브랜치의 변경 사항으로 PR 생성
+description: 현재 브랜치의 변경 사항을 분석하여 정해진 제목 형식과 본문 템플릿으로 PR을 생성. 사용자가 PR 생성을 요청할 때 사용
 argument-hint: "[PR에 반영할 요청 사항]"
 allowed-tools: Bash(git:*), Bash(gh:*), Bash(sed:*), Bash(xargs:*), Write, Skill
 ---
