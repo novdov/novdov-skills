@@ -8,7 +8,7 @@
 ## 플러그인 목록
 
 - `korean-writing`: 에이전트가 작성하는 한국어 글(문서, 커밋 메시지, PR 등)에 문체 규칙 적용
-- `spec-workflow`: 스펙 작성부터 리뷰, 작업 시작, 구현 검증, PR 생성까지 스펙 기반 작업 흐름 제공
+- `spec-workflow`: 스펙 작성부터 리뷰, 작업 시작, 구현 검증, PR 생성과 머지까지 스펙 기반 작업 흐름 제공
 - `github-actions`: GitHub Actions 워크플로에 action 버전 피닝과 보안 규칙 적용
 - `test-design`: 테스트 코드가 외부에서 관찰할 수 있는 결과로 계약을 검증하도록 테스트 설계 규칙 적용
 - `python`: 에이전트가 작성하는 Python 코드에 문법, 타입 힌트, import 규칙 적용
@@ -28,7 +28,7 @@
 
 ## spec-workflow 작업 흐름
 
-`write-spec` → `review-spec` → `start-work` → 구현 → `verify-spec` → `submit-pr`
+`write-spec` → `review-spec` → `start-work` → 구현 → `verify-spec` → `submit-pr` → `finish-pr`
 
 - `write-spec`: 사용자 인터뷰로 결정을 확정하고 계약(시그니처, 데이터 구조, 동작 변화)과 완료 기준을 기술
   - 변경이 기계적이거나 작으면 스펙 없이 바로 구현할지 사용자에게 먼저 질문
@@ -36,6 +36,7 @@
 - `start-work`: 작업 브랜치를 생성하고 스펙을 기준으로 작업 단위를 분할
 - `verify-spec`: 구현한 변경을 스펙과 대조하고 완료 기준을 실행하여 검증
 - `submit-pr`: 현재 브랜치의 변경 사항으로 정해진 제목 형식과 본문 템플릿에 맞춰 PR 생성
+- `finish-pr`: CI 통과를 기다린 뒤 현재 브랜치의 PR을 Squash Merge하고 로컬 브랜치 정리
 - `review-test`: 테스트가 완료 기준을 정확하게 검증하는지와 유지할 가치가 있는지 리뷰. 흐름과 별개로 필요할 때 실행
 
 ## 설치
